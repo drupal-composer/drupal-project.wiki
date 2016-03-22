@@ -1,6 +1,6 @@
-# Projects using drupal-composer/drupal-project
+Projects using drupal-composer/drupal-project
 
-# Distros
+# distributions
 
 - [Commerce 2.x](https://github.com/drupalcommerce/project-base)
 - [Thunder](https://github.com/BurdaMagazinOrg/thunder-infrastructure)
