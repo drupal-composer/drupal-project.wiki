@@ -1,10 +1,10 @@
-Projects using drupal-composer/drupal-project
+## Projects using drupal-composer/drupal-project
 
-# distributions
+### Distributions
 
 - [Commerce 2.x](https://github.com/drupalcommerce/project-base)
 - [Thunder](https://github.com/BurdaMagazinOrg/thunder-infrastructure)
 
-# Other Projects
+### Other Projects
 
 - [Drupal on Docker](http://drupaldocker.info/)
